@@ -6,3 +6,4 @@ age = current_year - birth_year
 
 print(f"Привет, {name}!")
 print(f"В конце {current_year} года вам будет {age} лет.")
+# Winter is coming
